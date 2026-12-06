@@ -3,8 +3,8 @@
 # run on distroless (no shell, no package manager) with the same Node version.
 # Must match .nvmrc and package.json "engines": Renovate updates them together
 # and CI fails if the runtime image ships a different Node version.
-ARG NODE_IMAGE=node:24.22.3-trixie-slim@sha256:4d00acb4bcc42c454c4eb801526f7ad7f772ea3bd4fd168c5cc2e384abcbb9d4
-ARG RUNTIME_IMAGE=gcr.io/distroless/nodejs24-debian13:latest@sha256:00828b4b52a98d4846f5b32f2bc855613e6f6f258f3040120503519ad28d654c
+ARG NODE_IMAGE=node:24.23.0-trixie-slim@sha256:83079001d4ca6bf276035aa1c7b819b9542fc87a858a4fdc52ccc014bbf92143
+ARG RUNTIME_IMAGE=gcr.io/distroless/nodejs24-debian13:latest@sha256:302890bc76ea169db085dfc12110a0a054492d74a8bdf27a62519fbaa1274413
 
 FROM ${NODE_IMAGE} AS build
 WORKDIR /app
